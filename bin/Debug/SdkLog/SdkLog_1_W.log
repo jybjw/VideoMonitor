@@ -1,0 +1,48 @@
+[2025-05-20 17:23:06.624][INF] The COM:Core ver is 5.3.6.30, 2018_08_16. Async:1.
+[2025-05-20 17:23:06.624][DBG] CCoreGlobalCtrl::GetHCNetUtilsAPI, new HCNetUtilsAPI SUCC
+[2025-05-20 17:23:06.624][DBG] CCoreGlobalCtrl::GetHCNetUtilsAPI, Init, SUCC, m_pHCNetUtilsAPI[161509912]
+[2025-05-20 17:23:06.624][DBG] CCoreGlobalCtrl::GetHCNetUtilsAPI, m_pHCNetUtilsAPI[161509912]
+[2025-05-20 17:23:06.624][INF] This hcnetsdk ver is 5.3.6.30 Ver 2018_08_16.
+[2025-05-20 17:23:06.681][INF] login dev 192.168.1.6:8000.
+[2025-05-20 17:23:06.682][INF] Private connect 192.168.1.6:8000 sock=1656 this=0xc5e47bc cmd=0x10000 port=50704
+[2025-05-20 17:23:06.682][INF] LogonDev1 in[192.168.1.6:8000]
+[2025-05-20 17:23:06.779][DBG] load[D:\Workspace\VideoMonitor\bin\Debug\HCNetSDKCom/HCVoiceTalk.dll] succ
+[2025-05-20 17:23:06.779][INF] AbilityAnalyze---Init-- start
+[2025-05-20 17:23:06.787][INF] The COM:VoiceTalk ver is 5.3.6.30, 2018_08_16.
+[2025-05-20 17:23:06.788][DBG] load[D:\Workspace\VideoMonitor\bin\Debug\HCNetSDKCom/HCGeneralCfgMgr.dll] succ
+[2025-05-20 17:23:06.789][INF] The COM:HCGeneralCfgMgr ver is 5.3.6.30, 2018_08_16.
+[2025-05-20 17:23:06.789][DBG] load[D:\Workspace\VideoMonitor\bin\Debug\HCNetSDKCom/HCPlayBack.dll] succ
+[2025-05-20 17:23:06.789][INF] The COM:HCPlayback ver is 5.3.6.30, 2018_08_16.
+[2025-05-20 17:23:06.790][DBG] load[D:\Workspace\VideoMonitor\bin\Debug\HCNetSDKCom/HCIndustry.dll] succ
+[2025-05-20 17:23:06.790][INF] The COM:HCIndustry ver is 5.3.6.30, 2018_08_16.
+[2025-05-20 17:23:06.791][DBG] load[D:\Workspace\VideoMonitor\bin\Debug\HCNetSDKCom/HCDisplay.dll] succ
+[2025-05-20 17:23:06.791][INF] The COM:HCDisplay ver is 5.3.6.30, 2018_08_16.
+[2025-05-20 17:23:06.792][DBG] load[D:\Workspace\VideoMonitor\bin\Debug\HCNetSDKCom/HCPreview.dll] succ
+[2025-05-20 17:23:06.792][INF] The COM:Preview ver is 5.3.6.30, 2018_08_16.
+[2025-05-20 17:23:06.793][DBG] load[D:\Workspace\VideoMonitor\bin\Debug\HCNetSDKCom/HCAlarm.dll] succ
+[2025-05-20 17:23:06.793][INF] The COM:HCAlarm ver is 5.3.6.30, 2018_08_16.
+[2025-05-20 17:23:06.794][INF] Private connect 192.168.1.6:8000 sock=1716 this=0xc5e4c28 cmd=0x110154 port=50705
+[2025-05-20 17:23:06.819][INF] login dev 192.168.1.22:8000.
+[2025-05-20 17:23:06.819][INF] Private connect 192.168.1.22:8000 sock=1724 this=0xc5e4c28 cmd=0x10000 port=50706
+[2025-05-20 17:23:06.819][INF] LogonDev1 in[192.168.1.22:8000]
+[2025-05-20 17:23:06.902][INF] login dev 192.168.1.139:8000.
+[2025-05-20 17:23:10.409][ERR] Private connect 192.168.1.139:8000 sock=1728 this=0xc5e5094 cmd=0x10000 sys_err=10060, timeout= 3500
+[2025-05-20 17:23:10.409][ERR] [192.168.1.139:8000]LogonDevice Link_CreateLink fail[7].
+[2025-05-20 17:23:12.337][INF] Private connect 192.168.1.6:8000 sock=1816 this=0xc5e5094 cmd=0x30293 port=50708
+[2025-05-20 17:23:12.342][INF] ID-IP-CHAN[0-192.168.1.6-33] [CPreviewSession::AdjustProtoType] StreamMode[0], StreamProtocol[0xffff]
+[2025-05-20 17:23:12.365][INF] GlobalCtrl load [D:\Workspace\VideoMonitor\bin\Debug\PlayCtrl.dll] with sdk path success and get handle[0x10000000]
+[2025-05-20 17:23:12.366][DBG] ID-IP-CHAN[0-192.168.1.6-33] [CPreviewPlayer::CreatePlayer] create player success, version is[v7.3.5.2c]
+[2025-05-20 17:23:12.368][INF] Private connect 192.168.1.6:8000 sock=1844 this=0xc5e5094 cmd=0x30000 port=50709
+[2025-05-20 17:23:12.370][INF] ID-IP-CHAN[0-192.168.1.6-33] [CGetTCPStream::Start] Stream Head Data Callback Start
+[2025-05-20 17:23:12.370][INF] ID-IP-CHAN[0-192.168.1.6-33] [CGetTCPStream::Start] Stream Head Data Callback End
+[2025-05-20 17:23:12.514][INF] ID-IP-CHAN[0-192.168.1.6-33] [CPreviewPlayer::OpenPlayer] open player[c6d6d8c] success
+[2025-05-20 17:23:12.515][DBG] ID-IP-CHAN[0-192.168.1.6-33] [CPreviewSession::Start] SUCC
+[2025-05-20 17:23:17.482][INF] Private connect 192.168.1.6:8000 sock=2116 this=0xc5e5500 cmd=0x30293 port=50711
+[2025-05-20 17:23:17.497][INF] Private connect 192.168.1.6:8000 sock=2116 this=0xc5e5500 cmd=0x30293 port=50712
+[2025-05-20 17:23:17.530][INF] ID-IP-CHAN[1-192.168.1.6-34] [CPreviewSession::AdjustProtoType] StreamMode[0], StreamProtocol[0xffff]
+[2025-05-20 17:23:17.530][DBG] ID-IP-CHAN[1-192.168.1.6-34] [CPreviewPlayer::CreatePlayer] create player success, version is[v7.3.5.2c]
+[2025-05-20 17:23:17.531][INF] Private connect 192.168.1.6:8000 sock=2116 this=0xc5e5500 cmd=0x30000 port=50713
+[2025-05-20 17:23:17.533][INF] ID-IP-CHAN[1-192.168.1.6-34] [CGetTCPStream::Start] Stream Head Data Callback Start
+[2025-05-20 17:23:17.533][INF] ID-IP-CHAN[1-192.168.1.6-34] [CGetTCPStream::Start] Stream Head Data Callback End
+[2025-05-20 17:23:17.543][INF] ID-IP-CHAN[1-192.168.1.6-34] [CPreviewPlayer::OpenPlayer] open player[c6d6db8] success
+[2025-05-20 17:23:17.543][DBG] ID-IP-CHAN[1-192.168.1.6-34] [CPreviewSession::Start] SUCC
